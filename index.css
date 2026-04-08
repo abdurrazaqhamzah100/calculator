@@ -1,0 +1,105 @@
+ body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      font-family: Arial, sans-serif;
+    }
+
+    /* Calculator container */
+    .calculator {
+      background: #1e1e1e;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+      width: 320px;
+    }
+
+    /* Display area */
+    .display-container {
+      background: #2d2d2d;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      min-height: 100px;
+      overflow: hidden;
+    }
+
+    /* Shows the calculation (like "5 + 3") */
+    #expression {
+      color: #888;
+      font-size: 18px;
+      min-height: 30px;
+      margin-bottom: 10px;
+      text-align: right;
+    }
+
+    /* Shows the current number or result */
+    #display {
+      color: #fff;
+      font-size: 36px;
+      font-weight: bold;
+      text-align: right;
+    }
+
+    /* Button grid layout */
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    /* All buttons */
+    button {
+      padding: 22px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    button:hover {
+      opacity: 0.85;
+    }
+
+    /* Number buttons (0-9 and .) */
+    .number {
+      background: #505050;
+      color: #fff;
+    }
+
+    /* Operator buttons (+, -, ×, /) */
+    .operator {
+      background: #ff9500;
+      color: #fff;
+    }
+
+    /* Clear button */
+    .clear {
+      background: #d4d4d4;
+      color: #000;
+    }
+
+    /* Delete button */
+    .delete {
+      background: #ff3b30;
+      color: #fff;
+    }
+
+    /* Equals button */
+    .equals {
+      background: #34c759;
+      color: #fff;
+    }
+
+    /* Make 0 button wider */
+    .zero {
+      grid-column: span 2;
+    }
+
+    .number:hover{
+      background-color: darkslategray;
+    }
